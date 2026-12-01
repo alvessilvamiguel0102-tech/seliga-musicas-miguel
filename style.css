@@ -1,0 +1,307 @@
+/* Zera margens padrão e ajusta o cálculo de tamanho */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define fundo escuro com degradê azul e fonte do sistema */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  color: #f1f5f9;
+  background: linear-gradient(180deg, #060b19 0%, #0f1f44 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Estiliza o cabeçalho com título e frase de apresentação */
+.cabecalho {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+}
+
+/* Destaca o título principal com a cor azul ciano */
+.cabecalho h1 {
+  font-size: 2.2rem;
+  color: #38bdf8;
+  margin-bottom: 0.5rem;
+}
+
+/* Estiliza o parágrafo do cabeçalho */
+.cabecalho p {/* Zera margens padrão e ajusta o cálculo de tamanho */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define fundo escuro com degradê azul e fonte do sistema */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  color: #f1f5f9;
+  background: linear-gradient(180deg, #060b19 0%, #0f1f44 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Estiliza o cabeçalho com título e frase de apresentação */
+.cabecalho {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+}
+
+/* Destaca o título principal com a cor azul ciano */
+.cabecalho h1 {
+  font-size: 2.2rem;
+  color: #38bdf8;
+  margin-bottom: 0.5rem;
+}
+
+/* Estiliza o parágrafo do cabeçalho */
+.cabecalho p {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+}
+
+/* Centraliza e limita a largura do conteúdo principal */
+.principal {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  flex: 1;
+}
+
+/* Cria grade de 3 colunas no computador */
+.grade-musicas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Estiliza cada card de música com fundo azul escuro */
+.card {
+  background-color: #132247;
+  border: 1px solid #1e3a8a;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Aplica leve aumento e sombra no card ao passar o mouse */
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 24px rgba(56, 189, 248, 0.28);
+}
+
+/* Estiliza o título da música dentro do card */
+.card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  color: #f1f5f9;
+}
+
+/* Define altura fixa e bordas arredondadas para os vídeos */
+.card iframe {
+  height: 220px;
+  border: none;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Estiliza o rodapé do projeto */
+.rodape {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+  background-color: #060b19;
+  color: #cbd5e1;
+  font-size: 1rem;
+}/* Zera margens padrão e ajusta o cálculo de tamanho */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define fundo escuro com degradê azul e fonte do sistema */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  color: #f1f5f9;
+  background: linear-gradient(180deg, #060b19 0%, #0f1f44 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Estiliza o cabeçalho com título e frase de apresentação */
+.cabecalho {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+}
+
+/* Destaca o título principal com a cor azul ciano */
+.cabecalho h1 {
+  font-size: 2.2rem;
+  color: #38bdf8;
+  margin-bottom: 0.5rem;
+}
+
+/* Estiliza o parágrafo do cabeçalho */
+.cabecalho p {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+}
+
+/* Centraliza e limita a largura do conteúdo principal */
+.principal {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  flex: 1;
+}
+
+/* Cria grade de 3 colunas no computador */
+.grade-musicas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Estiliza cada card de música com fundo azul escuro */
+.card {
+  background-color: #132247;
+  border: 1px solid #1e3a8a;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Aplica leve aumento e sombra no card ao passar o mouse */
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 24px rgba(56, 189, 248, 0.28);
+}
+
+/* Estiliza o título da música dentro do card */
+.card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  color: #f1f5f9;
+}
+
+/* Define altura fixa e bordas arredondadas para os vídeos */
+.card iframe {
+  height: 220px;
+  border: none;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Estiliza o rodapé do projeto */
+.rodape {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+  background-color: #060b19;
+  color: #cbd5e1;
+  font-size: 1rem;
+}
+
+/* Adapta a grade para 1 coluna em telas de celular */
+@media (max-width: 768px) {
+  .grade-musicas {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecalho h1 {
+    font-size: 1.75rem;
+  }
+}
+
+/* Adapta a grade para 1 coluna em telas de celular */
+@media (max-width: 768px) {
+  .grade-musicas {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecalho h1 {
+    font-size: 1.75rem;
+  }
+}
+  font-size: 1.05rem;
+  color: #cbd5e1;
+}
+
+/* Centraliza e limita a largura do conteúdo principal */
+.principal {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  flex: 1;
+}
+
+/* Cria grade de 3 colunas no computador */
+.grade-musicas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Estiliza cada card de música com fundo azul escuro */
+.card {
+  background-color: #132247;
+  border: 1px solid #1e3a8a;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Aplica leve aumento e sombra no card ao passar o mouse */
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 24px rgba(56, 189, 248, 0.28);
+}
+
+/* Estiliza o título da música dentro do card */
+.card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  color: #f1f5f9;
+}
+
+/* Define altura fixa e bordas arredondadas para os vídeos */
+.card iframe {
+  height: 220px;
+  border: none;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Estiliza o rodapé do projeto */
+.rodape {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+  background-color: #060b19;
+  color: #cbd5e1;
+  font-size: 1rem;
+}
+
+/* Adapta a grade para 1 coluna em telas de celular */
+@media (max-width: 768px) {
+  .grade-musicas {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecalho h1 {
+    font-size: 1.75rem;
+  }
+}
